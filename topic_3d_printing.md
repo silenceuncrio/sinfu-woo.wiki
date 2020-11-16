@@ -13,13 +13,11 @@
 
 # 學習
 
-## 實體書 
-- [工程圖學 精簡版（附範例光碟）（第二版）](https://www.books.com.tw/products/0010833597?loc=P_br_r0vq68ygz_D_2aabd0_B_2)
-
-
-
-## youtube
-- [《國立中山大學開放式課程》工程圖學(張揚祺老師)](https://www.youtube.com/playlist?list=PLuz2BOX_eyHECGHrCot-FqbV7Nk_q7Avz)
+要成長就需要學習
+- 實體書 
+  - [工程圖學 精簡版（附範例光碟）（第二版）](https://www.books.com.tw/products/0010833597?loc=P_br_r0vq68ygz_D_2aabd0_B_2)
+- youtube
+  - [《國立中山大學開放式課程》工程圖學(張揚祺老師)](https://www.youtube.com/playlist?list=PLuz2BOX_eyHECGHrCot-FqbV7Nk_q7Avz)
 
 
 
