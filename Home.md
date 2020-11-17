@@ -26,5 +26,11 @@
 
 
 
+# Reference
+- [如何自己申請公司行號：10個步驟](https://eztaxtw.com/%E5%85%AC%E5%8F%B8%E8%A1%8C%E8%99%9F%E7%94%B3%E8%AB%8B%E6%B5%81%E7%A8%8B/)
+- [公司營業登記"後"要注意的4件事](https://eztaxtw.com/%e7%87%9f%e6%a5%ad%e7%99%bb%e8%a8%98%e5%be%8c%e8%a6%81%e6%b3%a8%e6%84%8f%e7%9a%844%e4%bb%b6%e4%ba%8b/)
+
+
+
 
 
