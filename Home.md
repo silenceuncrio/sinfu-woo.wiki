@@ -19,10 +19,11 @@
 
 
 
-# 項目研究
+# 項目評估
 
-就各項目的研究
+就有潛力有興趣的項目花時間評估
 - [3D列印](topic_3d_printing)
+- [虛擬貨幣](survey_virtual_currency)
 
 
 
